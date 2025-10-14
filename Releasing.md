@@ -73,6 +73,8 @@ $ ./admin-tools/install-all-3.8-3.10.sh
 
 # Release on GitHub
 
+Goto https://github.com/rocky/xasm/releases/new
+
 Set the version, copy the `NEWS.md` item, and upload the binaries.
 
 # Pull tag:
