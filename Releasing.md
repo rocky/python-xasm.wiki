@@ -43,14 +43,14 @@ $ admin-tools/check-newest-versions.sh
 ```
 
 ```console
-$ ./admin-tools/merge-for-3.8.sh
+$ ./admin-tools/merge-for-3.6.sh
 $ git commit && git commit .
 $ make check
 $ ./admin-tools/check-3.6-3.10-versions.sh
 $ git push origin HEAD
 ```
 
-# Check package on github
+# Check package on GitHub
 
 ```console
 $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
@@ -71,7 +71,7 @@ $ ./admin-tools/make-dist-newest.sh
 $ ./admin-tools/install-all-3.8-3.10.sh
 ```
 
-# Release on Github
+# Release on GitHub
 
 Set the version, copy the `NEWS.md` item, and upload the binaries.
 
@@ -104,4 +104,4 @@ Check on https://pypi.org/project/xasm/
 
 # Bump version to dev
 
-In `xasm/version.py bump number and add `.dev0`.
+In `xasm/version.py bump the number and add `.dev0`.
